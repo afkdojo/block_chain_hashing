@@ -1,6 +1,6 @@
 # Blockchain Hashing
 
-[![Hits](https://hits.sh/github.com/vmsaif/block_chain_hashing.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/block_chain_hashing/)
+[![Hits](https://hits.sh/github.com/afkdojo/block_chain_hashing.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/block_chain_hashing/)
 
 A Java program that implements a MerkleTree to be used in a blockchain.
 
